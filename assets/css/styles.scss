@@ -259,8 +259,6 @@ body.home-page #title-block-header { display: none; }
 .home-kicker, .home-card-kicker, .home-glance-label {
   font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: $primary;
 }
 .home-hero h1 {
@@ -372,7 +370,6 @@ body.home-page #title-block-header { display: none; }
 .home-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .home-step { padding: 0.2rem 0.5rem 0.2rem 1.1rem; border-left: 2px solid $primary; }
 .home-step p { color: $muted; font-size: 0.93rem; margin: 0; }
-.home-step-number { color: $primary; font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; }
 #quarto-content .home-step h3 { margin-top: 0.35rem; }
 
 
@@ -388,7 +385,7 @@ body.home-page #title-block-header { display: none; }
 }
 .home-footer p { color: $muted; font-size: 0.93rem; }
 #quarto-content .home-footer h2 { margin: 1.75rem 0 0.75rem !important; font-size: 1.25rem; }
-#quarto-content .home-footer h3 { margin: 1.95rem 0 0.75rem; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: $primary; }
+#quarto-content .home-footer h3 { margin: 1.95rem 0 0.75rem; font-size: 1rem; font-weight: 600; color: $headings-color; }
 .home-footer-links ul { list-style: none; margin: 0; padding: 0; }
 .home-footer-links li { padding: 0.25rem 0; font-size: 0.93rem; color: $muted; }
 // Below it, the site's footer becomes the band's bottom line: the GitHub links

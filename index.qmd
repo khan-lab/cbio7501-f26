@@ -12,7 +12,7 @@ when-profile show in one format. The previous version is index-backup.qmd. -->
 ::::::: {.home-hero .column-screen}
 :::::: {.home-hero-inner}
 :::: {.home-hero-copy}
-[{{< event kicker >}}]{.home-kicker}
+[[Course]{.content-visible when-profile="course"}[Workshop]{.content-visible when-profile="workshop"}[Self-paced]{.content-visible when-profile="self-paced"}]{.home-kicker}
 
 # {{< meta event.title >}} {.unnumbered .unlisted}
 
@@ -24,12 +24,10 @@ Free and open, with no genomics background needed.]{.home-subtitle}
 
 {{< event register >}}
 [Start learning](contents.qmd){.btn .btn-primary}
-[Set up your computer](pages/00-setup.qmd){.btn .btn-outline-primary}
+[Set up](pages/00-setup.qmd){.btn .btn-outline-primary}
 ::::
 
 :::: {.home-glance}
-[At a glance]{.home-glance-label}
-
 {{< event glance >}}
 ::::
 ::::::
@@ -111,8 +109,6 @@ Through this [course]{.content-visible unless-profile="workshop"}[workshop]{.con
 ::::
 
 :::: {.home-goal-card}
-[The goal]{.home-card-kicker}
-
 [From raw data to results anyone can reproduce]{.home-goal-title}
 
 ::: {.home-flow}
@@ -164,14 +160,12 @@ Apply what you learned to organize, document, automate and share an analysis fro
 
 :::: {.home-steps}
 ::: {.home-step}
-[1]{.home-step-number}
 
 ### Slides: the *why*
 
 A short slide deck that gives the background and the motivation.
 :::
 ::: {.home-step}
-[2]{.home-step-number}
 
 ### Tutorial: the *how*
 
@@ -179,7 +173,6 @@ Self-contained, with copy-and-paste commands, expected output, exercises and
 troubleshooting.
 :::
 ::: {.home-step}
-[3]{.home-step-number}
 
 ### *Break it*
 
